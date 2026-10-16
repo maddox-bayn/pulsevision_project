@@ -1,0 +1,28 @@
+# ==========================================
+# Virtual Environments (DO NOT COMMIT)
+# ==========================================
+.venv/
+venv/
+ENV/
+env/
+virtualenv/
+.env/
+pyvenv.cfg
+.python-version
+pip-selfcheck.json
+
+# ==========================================
+# Byte-compiled / optimized / DLL files
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ==========================================
+# Environment Variables & Secrets
+# ==========================================
+.env
+.env.local
+.env.*
+!.env.example
